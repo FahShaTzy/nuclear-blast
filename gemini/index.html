@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>20 Versions of a Nuclear Blast — All Code (Made by Gemini)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Main stage wrapper: 9:16 vertical reel by default, toggleable to 16:9 widescreen -->
+    <div id="stage-frame" class="aspect-reel">
+      <canvas id="gl-canvas"></canvas>
+
+      <!-- Authentic Reel HUD Overlay -->
+      <div id="hud-overlay">
+        <div id="hud-top">
+          <div id="intro-headline" class="visible">
+            <div class="headline-main">Every second</div>
+            <div class="headline-sub">makes this nuclear blast more real.</div>
+          </div>
+
+          <!-- 20 Interactive Version Pills -->
+          <div id="pill-bar" aria-label="20 Versions Progress"></div>
+
+          <!-- "+ FEATURE" pop-in subtitle -->
+          <div id="version-tag" class="hidden"></div>
+
+          <!-- V20 Countdown: 3, 2, 1 -->
+          <div id="countdown-number" class="hidden">3</div>
+
+          <!-- V20 Detonation Distance Meter -->
+          <div id="sound-wait-panel" class="hidden">
+            <div class="wait-title">Wait for the sound.</div>
+            <div id="distance-readout" class="wait-distance">1,180 m</div>
+          </div>
+
+          <!-- V20 Finale Credits -->
+          <div id="finale-credits" class="hidden">
+            <div class="credits-line1">20 versions. All code.</div>
+            <div id="credits-line2" class="credits-line2 hidden">Made by Gemini.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Start / Audio Unlock Screen -->
+      <div id="start-overlay">
+        <div class="start-card">
+          <div class="start-badge">20 VERSIONS &bull; 100% PROCEDURAL CODE</div>
+          <h1>Nuclear Blast Evolution</h1>
+          <p>From 18&times;32 grey squares to real-time WebGL2 volumetric raymarching, blackbody inner fire, wet road reflections, synthesized audio &amp; shockwave destruction.</p>
+          <button id="btn-launch" type="button">
+            <span class="play-icon">&#9654;</span>
+            <span>START SEQUENCE (WITH SOUND)</span>
+          </button>
+          <div class="start-hint">Click any of the 20 pills anytime to inspect a specific version</div>
+        </div>
+      </div>
+
+      <!-- Floating Bottom Control Bar (auto-fades during playback, appears on hover/tap) -->
+      <div id="control-dock">
+        <button id="btn-play-pause" class="ctrl-btn" type="button" title="Play / Pause (Space)">&#10074;&#10074;</button>
+        <button id="btn-restart" class="ctrl-btn" type="button" title="Restart from Version 1 (R)">&#8634;</button>
+        <div id="ctrl-version-info">
+          <span id="ctrl-v-num">V1/20</span>
+          <span id="ctrl-v-name">GREY SQUARES</span>
+        </div>
+        <button id="btn-lock" class="ctrl-btn" type="button" title="Lock / Loop Current Version (L)">AUTO</button>
+        <button id="btn-aspect" class="ctrl-btn" type="button" title="Toggle 9:16 Reel / Fullscreen Widescreen (F)">9:16</button>
+        <button id="btn-mute" class="ctrl-btn" type="button" title="Mute / Unmute Audio (M)">&#128266;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/math.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/pixel2d.js"></script>
+  <script src="js/geometry.js"></script>
+  <script src="js/shaders.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
